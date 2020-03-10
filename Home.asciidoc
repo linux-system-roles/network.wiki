@@ -1,0 +1,42 @@
+##  Improve Network Linux System Role 2020 GSoC project
+ 
+- Difficulty: Intermediate
+- Technology: Python, Ansible
+- Mentor:  Till Maas, Thomas Haller
+- GitHub: @tyll, @thom311
+- Project URL: https://github.com/linux-system-roles/network/
+
+### Description
+
+The Network Linux System Role provides a uniform configuration interface for
+network-scripts and NetworkManager. In this project, the role would be
+improved. There are several areas that could be selected by an intern depending
+on their interest:
+
+#### Add support for more interfaces/options, this includes the following tasks
+    * Write missing tests/documentation for open PRs to finalize them
+    * Add support for wake-on-lan options:    https://github.com/linux-system-roles/network/issues/150
+    * Add proper support for team and make the configuration more uniform with bonding
+
+#### Improve the testing framework
+    * Write an integration test to become familiar with the role, for example for https://github.com/linux-system-roles/network/issues/124
+    * Make the tests more uniform (they developed over the time. Adjust old tests to use the conventions of newer tests)
+    * Add support to test the ansible module directly via pytest instead of only via ansible-playbook
+    * Simplify test playbooks by writing custom Ansible modules that simplify test setup/preparation and assertions
+
+
+#### Network state management (most difficult)
+    * Support to update only partial settings
+    * Return the current network configuration
+    * Initially only the configuration files
+    * Maybe also the runtime state
+
+
+
+### What are we looking for
+    * Interest in writing high-quality code in Python for Ansible
+    * Personal accountability with regular, clear and open communication
+    * Ability to independently transfer feedback into code
+    * Support for more features or a better test framework
+    * Effective collaboration via GitHub, IRC and video conferences
+
