@@ -2,8 +2,7 @@
  
 - Difficulty: Intermediate
 - Technology: Python, Ansible
-- Mentor:  Till Maas, Thomas Haller
-- GitHub: @tyll, @thom311
+- Mentors:  Till Maas (tyll) for Python/Ansible, Thomas Haller (thom311) for NetworkManager/initscripts/Linux networking
 - Project URL: https://github.com/linux-system-roles/network/
 
 ### Description
